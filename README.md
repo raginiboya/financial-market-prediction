@@ -1,5 +1,7 @@
 # Financial Market Movement Prediction Using News Sentiment and Market Data
 
+![Financial Market Prediction app](financial_app.png)
+
 An end-to-end data science and machine learning project that analyzes Apple Inc. (AAPL) market data and financial-news sentiment to predict whether Apple’s closing price will increase or decrease on the next trading day.
 
 The project includes data collection, preprocessing, NLP sentiment analysis, time-series feature engineering, four classification models, SHAP explainability and an interactive Streamlit dashboard.
