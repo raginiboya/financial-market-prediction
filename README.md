@@ -262,21 +262,18 @@ The application displays:
 ## Project Structure
 
 ```text
-Financial_Market_Prediction/
+financial-market-prediction/
 │
 ├── dashboard/
 │   └── app.py
 │
 ├── data/
-│   ├── raw/
 │   └── processed/
 │       ├── AAPL_market_clean.csv
 │       ├── AAPL_market_features.csv
 │       ├── AAPL_market_with_target.csv
-│       ├── AAPL_news_scored.csv
 │       ├── AAPL_daily_sentiment.csv
-│       ├── AAPL_modeling_dataset.csv
-│       └── financial_news_clean.csv
+│       └── AAPL_modeling_dataset.csv
 │
 ├── models/
 │   ├── aapl_movement_logistic_model.joblib
@@ -293,7 +290,6 @@ Financial_Market_Prediction/
 ├── reports/
 │
 ├── presentation/
-├── src/
 ├── .gitignore
 ├── README.md
 └── requirements.txt
@@ -305,7 +301,7 @@ Financial_Market_Prediction/
 
 ```bash
 git clone https://github.com/raginiboya/financial-market-prediction.git
-cd Financial_Market_Prediction
+cd financial-market-prediction
 ```
 
 ### 2. Create a virtual environment
@@ -314,10 +310,18 @@ cd Financial_Market_Prediction
 python -m venv venv
 ```
 
-### 3. Activate the environment on Windows
+### 3. Activate the environment
+
+Windows PowerShell:
 
 ```powershell
 .\venv\Scripts\Activate.ps1
+```
+
+macOS/Linux:
+
+```bash
+source venv/bin/activate
 ```
 
 ### 4. Install the required libraries
